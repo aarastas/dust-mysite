@@ -1,0 +1,6 @@
+.env
+mysite/dust-202817-*.json
+mysite/credentials.json
+mysite/secret_key.py
+token.pickle
+.ssh/
